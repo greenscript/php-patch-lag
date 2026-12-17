@@ -391,6 +391,101 @@
           }
         },
         "notes": "No published timestamps: at is when the collector (or a manual observation) first saw the version. A branch with at=null was already present at the collector's first poll (seen_by)."
+      },
+      "debian-bookworm": {
+        "first_fix_at": "2026-12-17T17:33:32Z",
+        "first_fix_delay_minutes": 200,
+        "at": "2026-12-17T17:33:32Z",
+        "delay_minutes": 200,
+        "complete": true,
+        "precision": "exact",
+        "source": "security-tracker.debian.org CVE pages + DSA/DLA announcement dates (bookworm)",
+        "per_cve": {
+          "CVE-2024-8928": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          },
+          "CVE-2026-128988": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          },
+          "CVE-2026-150185": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          },
+          "CVE-2026-150387": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          },
+          "CVE-2026-150630": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          },
+          "CVE-2026-150690": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          },
+          "CVE-2026-150691": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          },
+          "CVE-2026-150728": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          },
+          "CVE-2026-150739": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          },
+          "CVE-2026-151055": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          },
+          "CVE-2026-151056": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          },
+          "CVE-2026-151070": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          },
+          "CVE-2026-151083": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          },
+          "CVE-2026-151112": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          },
+          "CVE-2026-151113": {
+            "at": "2026-12-17T17:33:32Z",
+            "advisory": "DLA-4993-1",
+            "version": "8.2.37-1~deb12u1"
+          }
+        },
+        "notes": "first_fix = earliest DSA/DLA among the CVEs, all fixed = latest once every affected CVE has one; bookworm is covered by DLA (LTS) once it left regular security support",
+        "cves_fixed": 15,
+        "cves_total": 15,
+        "advisories": [
+          "DLA-4993-1"
+        ],
+        "versions": [
+          "8.2.37-1~deb12u1"
+        ]
       }
     },
     "php_net_date": "2026-12-17"
