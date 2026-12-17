@@ -1,5 +1,401 @@
 [
   {
+    "id": "2026-12-17",
+    "branches": {
+      "8.2": "8.2.37",
+      "8.3": "8.3.38",
+      "8.4": "8.4.29",
+      "8.5": "8.5.14",
+      "8.6": "8.6.1"
+    },
+    "cves": [
+      "CVE-2024-8928",
+      "CVE-2026-128988",
+      "CVE-2026-150185",
+      "CVE-2026-150387",
+      "CVE-2026-150630",
+      "CVE-2026-150690",
+      "CVE-2026-150691",
+      "CVE-2026-150728",
+      "CVE-2026-150739",
+      "CVE-2026-151055",
+      "CVE-2026-151056",
+      "CVE-2026-151070",
+      "CVE-2026-151083",
+      "CVE-2026-151112",
+      "CVE-2026-151113"
+    ],
+    "max_cvss": 9.3,
+    "max_severity": "critical",
+    "cve_details": {
+      "CVE-2024-8928": {
+        "severity": "high",
+        "cvss": 8.7
+      },
+      "CVE-2026-128988": {
+        "severity": "critical",
+        "cvss": 9.2
+      },
+      "CVE-2026-150185": {
+        "severity": "high",
+        "cvss": 8.7
+      },
+      "CVE-2026-150387": {
+        "severity": "medium",
+        "cvss": 5.3
+      },
+      "CVE-2026-150630": {
+        "severity": "critical",
+        "cvss": 9.2
+      },
+      "CVE-2026-150690": {
+        "severity": "medium",
+        "cvss": 6.3
+      },
+      "CVE-2026-150691": {
+        "severity": "critical",
+        "cvss": 9.2
+      },
+      "CVE-2026-150728": {
+        "severity": "medium",
+        "cvss": 6.3
+      },
+      "CVE-2026-150739": {
+        "severity": "high",
+        "cvss": 8.2
+      },
+      "CVE-2026-151055": {
+        "severity": "medium",
+        "cvss": 6.9
+      },
+      "CVE-2026-151056": {
+        "severity": "medium",
+        "cvss": 6.9
+      },
+      "CVE-2026-151070": {
+        "severity": "critical",
+        "cvss": 9.3
+      },
+      "CVE-2026-151083": {
+        "severity": "medium",
+        "cvss": 6.9
+      },
+      "CVE-2026-151112": {
+        "severity": "medium",
+        "cvss": 6.9
+      },
+      "CVE-2026-151113": {
+        "severity": "critical",
+        "cvss": 9.2
+      }
+    },
+    "upstream_at": "2026-12-17T14:13:06Z",
+    "upstream_precision": "exact",
+    "channels": {
+      "docker-official": {
+        "first_fix_at": "2026-12-17T14:35:17Z",
+        "first_fix_delay_minutes": 22,
+        "at": "2026-12-17T14:35:17Z",
+        "delay_minutes": 22,
+        "complete": true,
+        "precision": "exact",
+        "source": "docker-library/official-images commits touching library/php (first commit listing the tag)",
+        "per_branch": {
+          "8.2": {
+            "version": "8.2.37",
+            "at": "2026-12-17T14:35:17Z",
+            "commit": "06aec73a06"
+          },
+          "8.3": {
+            "version": "8.3.38",
+            "at": "2026-12-17T14:35:17Z",
+            "commit": "06aec73a06"
+          },
+          "8.4": {
+            "version": "8.4.29",
+            "at": "2026-12-17T14:35:17Z",
+            "commit": "06aec73a06"
+          },
+          "8.5": {
+            "version": "8.5.14",
+            "at": "2026-12-17T14:35:17Z",
+            "commit": "06aec73a06"
+          },
+          "8.6": {
+            "version": "8.6.1",
+            "at": "2026-12-17T14:35:17Z",
+            "commit": "06aec73a06"
+          }
+        },
+        "notes": "Time is the manifest merge; images build shortly after, so availability on Docker Hub may be later"
+      },
+      "debian-trixie": {
+        "first_fix_at": "2026-12-17T14:50:40Z",
+        "first_fix_delay_minutes": 38,
+        "at": "2026-12-17T14:50:40Z",
+        "delay_minutes": 38,
+        "complete": true,
+        "precision": "exact",
+        "source": "security-tracker.debian.org CVE pages + DSA/DLA announcement dates (trixie)",
+        "per_cve": {
+          "CVE-2024-8928": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          },
+          "CVE-2026-128988": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          },
+          "CVE-2026-150185": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          },
+          "CVE-2026-150387": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          },
+          "CVE-2026-150630": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          },
+          "CVE-2026-150690": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          },
+          "CVE-2026-150691": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          },
+          "CVE-2026-150728": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          },
+          "CVE-2026-150739": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          },
+          "CVE-2026-151055": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          },
+          "CVE-2026-151056": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          },
+          "CVE-2026-151070": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          },
+          "CVE-2026-151083": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          },
+          "CVE-2026-151112": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          },
+          "CVE-2026-151113": {
+            "at": "2026-12-17T14:50:40Z",
+            "advisory": "DSA-6720-1",
+            "version": "8.4.29-1~deb13u1"
+          }
+        },
+        "notes": "first_fix = earliest DSA/DLA among the CVEs, all fixed = latest once every affected CVE has one; bookworm is covered by DLA (LTS) once it left regular security support",
+        "cves_fixed": 15,
+        "cves_total": 15,
+        "advisories": [
+          "DSA-6720-1"
+        ],
+        "versions": [
+          "8.4.29-1~deb13u1"
+        ]
+      },
+      "serverpilot-noble": {
+        "first_fix_at": "2026-12-17T19:04:00Z",
+        "first_fix_delay_minutes": 291,
+        "at": "2026-12-17T19:04:00Z",
+        "delay_minutes": 291,
+        "complete": true,
+        "precision": "hourly-poll",
+        "source": "first seen by collector",
+        "per_branch": {
+          "8.2": {
+            "version": "8.2.37-1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.3": {
+            "version": "8.3.38-1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.4": {
+            "version": "8.4.29-1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.5": {
+            "version": "8.5.14-1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.6": {
+            "version": "8.6.1-1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          }
+        },
+        "notes": "No published timestamps: at is when the collector (or a manual observation) first saw the version. A branch with at=null was already present at the collector's first poll (seen_by)."
+      },
+      "serverpilot-jammy": {
+        "first_fix_at": "2026-12-17T19:04:00Z",
+        "first_fix_delay_minutes": 291,
+        "at": "2026-12-17T19:04:00Z",
+        "delay_minutes": 291,
+        "complete": true,
+        "precision": "hourly-poll",
+        "source": "first seen by collector",
+        "per_branch": {
+          "8.2": {
+            "version": "8.2.37-1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.3": {
+            "version": "8.3.38-1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.4": {
+            "version": "8.4.29-1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.5": {
+            "version": "8.5.14-1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.6": {
+            "version": "8.6.1-1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          }
+        },
+        "notes": "No published timestamps: at is when the collector (or a manual observation) first saw the version. A branch with at=null was already present at the collector's first poll (seen_by)."
+      },
+      "ondrej-debian-bookworm": {
+        "first_fix_at": "2026-12-17T19:04:00Z",
+        "first_fix_delay_minutes": 291,
+        "at": "2026-12-17T19:04:00Z",
+        "delay_minutes": 291,
+        "complete": true,
+        "precision": "hourly-poll",
+        "source": "first seen by collector",
+        "per_branch": {
+          "8.2": {
+            "version": "8.2.37-1+debsuryorg12.1+1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.3": {
+            "version": "8.3.38-1+debsuryorg12.1+1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.4": {
+            "version": "8.4.29-1+debsuryorg12.1+1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.5": {
+            "version": "8.5.14-1+debsuryorg12.1+1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.6": {
+            "version": "8.6.1-1+debsuryorg12.1+1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          }
+        },
+        "notes": "No published timestamps: at is when the collector (or a manual observation) first saw the version. A branch with at=null was already present at the collector's first poll (seen_by)."
+      },
+      "ondrej-debian-trixie": {
+        "first_fix_at": "2026-12-17T19:04:00Z",
+        "first_fix_delay_minutes": 291,
+        "at": "2026-12-17T19:04:00Z",
+        "delay_minutes": 291,
+        "complete": true,
+        "precision": "hourly-poll",
+        "source": "first seen by collector",
+        "per_branch": {
+          "8.2": {
+            "version": "8.2.37-1+debsuryorg13.1+1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.3": {
+            "version": "8.3.38-1+debsuryorg13.1+1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.4": {
+            "version": "8.4.29-1+debsuryorg13.1+1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.5": {
+            "version": "8.5.14-1+debsuryorg13.1+1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          },
+          "8.6": {
+            "version": "8.6.1-1+debsuryorg13.1+1",
+            "at": "2026-12-17T19:04:00Z",
+            "precision": "hourly-poll",
+            "source": "first seen by collector"
+          }
+        },
+        "notes": "No published timestamps: at is when the collector (or a manual observation) first saw the version. A branch with at=null was already present at the collector's first poll (seen_by)."
+      }
+    },
+    "php_net_date": "2026-12-17"
+  },
+  {
     "id": "2026-11-19",
     "branches": {
       "8.2": "8.2.36",
