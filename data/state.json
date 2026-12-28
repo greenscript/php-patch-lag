@@ -357,6 +357,11 @@
           "first_seen": "2026-12-17T19:04:00Z",
           "precision": "hourly-poll",
           "source": "first seen by collector"
+        },
+        "8.1.34-21+debsuryorg12.1+1": {
+          "first_seen": "2026-12-28T22:35:00Z",
+          "precision": "hourly-poll",
+          "source": "first seen by collector"
         }
       },
       "php8.2-fpm": {
@@ -393,6 +398,11 @@
           "first_seen": "2026-12-17T19:04:00Z",
           "precision": "hourly-poll",
           "source": "first seen by collector"
+        },
+        "8.2.37-2+debsuryorg12.1+1": {
+          "first_seen": "2026-12-28T22:35:00Z",
+          "precision": "hourly-poll",
+          "source": "first seen by collector"
         }
       },
       "php8.3-fpm": {
@@ -427,6 +437,11 @@
         },
         "8.3.38-1+debsuryorg12.1+1": {
           "first_seen": "2026-12-17T19:04:00Z",
+          "precision": "hourly-poll",
+          "source": "first seen by collector"
+        },
+        "8.3.38-2+debsuryorg12.1+1": {
+          "first_seen": "2026-12-28T22:35:00Z",
           "precision": "hourly-poll",
           "source": "first seen by collector"
         }
@@ -470,6 +485,11 @@
           "first_seen": "2026-12-17T19:04:00Z",
           "precision": "hourly-poll",
           "source": "first seen by collector"
+        },
+        "8.4.29-2+debsuryorg12.1+1": {
+          "first_seen": "2026-12-28T22:35:00Z",
+          "precision": "hourly-poll",
+          "source": "first seen by collector"
         }
       },
       "php8.5-fpm": {
@@ -509,6 +529,11 @@
         },
         "8.5.14-1+debsuryorg12.1+1": {
           "first_seen": "2026-12-17T19:04:00Z",
+          "precision": "hourly-poll",
+          "source": "first seen by collector"
+        },
+        "8.5.14-2+debsuryorg12.1+1": {
+          "first_seen": "2026-12-28T22:35:00Z",
           "precision": "hourly-poll",
           "source": "first seen by collector"
         }
@@ -557,6 +582,11 @@
           "first_seen": "2026-12-17T19:04:00Z",
           "precision": "hourly-poll",
           "source": "first seen by collector"
+        },
+        "8.6.1-2+debsuryorg12.1+1": {
+          "first_seen": "2026-12-28T22:35:00Z",
+          "precision": "hourly-poll",
+          "source": "first seen by collector"
         }
       }
     },
@@ -595,6 +625,11 @@
           "first_seen": "2026-12-17T19:04:00Z",
           "precision": "hourly-poll",
           "source": "first seen by collector"
+        },
+        "8.1.34-21+debsuryorg13.1+1": {
+          "first_seen": "2026-12-28T22:35:00Z",
+          "precision": "hourly-poll",
+          "source": "first seen by collector"
         }
       },
       "php8.2-fpm": {
@@ -629,6 +664,11 @@
         },
         "8.2.37-1+debsuryorg13.1+1": {
           "first_seen": "2026-12-17T19:04:00Z",
+          "precision": "hourly-poll",
+          "source": "first seen by collector"
+        },
+        "8.2.37-2+debsuryorg13.1+1": {
+          "first_seen": "2026-12-28T22:35:00Z",
           "precision": "hourly-poll",
           "source": "first seen by collector"
         }
@@ -672,6 +712,11 @@
           "first_seen": "2026-12-17T19:04:00Z",
           "precision": "hourly-poll",
           "source": "first seen by collector"
+        },
+        "8.3.38-2+debsuryorg13.1+1": {
+          "first_seen": "2026-12-28T22:35:00Z",
+          "precision": "hourly-poll",
+          "source": "first seen by collector"
         }
       },
       "php8.4-fpm": {
@@ -713,6 +758,11 @@
           "first_seen": "2026-12-17T19:04:00Z",
           "precision": "hourly-poll",
           "source": "first seen by collector"
+        },
+        "8.4.29-2+debsuryorg13.1+1": {
+          "first_seen": "2026-12-28T22:35:00Z",
+          "precision": "hourly-poll",
+          "source": "first seen by collector"
         }
       },
       "php8.5-fpm": {
@@ -752,6 +802,11 @@
         },
         "8.5.14-1+debsuryorg13.1+1": {
           "first_seen": "2026-12-17T19:04:00Z",
+          "precision": "hourly-poll",
+          "source": "first seen by collector"
+        },
+        "8.5.14-2+debsuryorg13.1+1": {
+          "first_seen": "2026-12-28T22:35:00Z",
           "precision": "hourly-poll",
           "source": "first seen by collector"
         }
@@ -798,6 +853,11 @@
         },
         "8.6.1-1+debsuryorg13.1+1": {
           "first_seen": "2026-12-17T19:04:00Z",
+          "precision": "hourly-poll",
+          "source": "first seen by collector"
+        },
+        "8.6.1-2+debsuryorg13.1+1": {
+          "first_seen": "2026-12-28T22:35:00Z",
           "precision": "hourly-poll",
           "source": "first seen by collector"
         }
