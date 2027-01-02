@@ -884,29 +884,29 @@
   },
   "checked": {
     "2026-07-30": {
-      "serverpilot-noble": "2026-12-25T19:54:00Z",
-      "serverpilot-jammy": "2026-12-25T19:54:00Z",
-      "ondrej-debian-bookworm": "2026-12-25T19:54:00Z",
-      "ondrej-debian-trixie": "2026-12-25T19:54:00Z"
+      "serverpilot-noble": "2027-01-02T00:46:00Z",
+      "serverpilot-jammy": "2027-01-02T00:46:00Z",
+      "ondrej-debian-bookworm": "2027-01-02T00:46:00Z",
+      "ondrej-debian-trixie": "2027-01-02T00:46:00Z"
     },
     "2026-07-02": {
-      "serverpilot-noble": "2026-12-25T19:54:00Z",
-      "serverpilot-jammy": "2026-12-25T19:54:00Z",
-      "ondrej-debian-bookworm": "2026-12-25T19:54:00Z",
-      "ondrej-debian-trixie": "2026-12-25T19:54:00Z"
+      "serverpilot-noble": "2027-01-02T00:46:00Z",
+      "serverpilot-jammy": "2027-01-02T00:46:00Z",
+      "ondrej-debian-bookworm": "2027-01-02T00:46:00Z",
+      "ondrej-debian-trixie": "2027-01-02T00:46:00Z"
     },
     "2026-05-07": {
       "ubuntu-noble": "2027-01-01T11:15:00Z",
-      "serverpilot-noble": "2026-12-25T19:54:00Z",
-      "serverpilot-jammy": "2026-12-25T19:54:00Z",
-      "ondrej-debian-bookworm": "2026-12-25T19:54:00Z",
-      "ondrej-debian-trixie": "2026-12-25T19:54:00Z"
+      "serverpilot-noble": "2027-01-02T00:46:00Z",
+      "serverpilot-jammy": "2027-01-02T00:46:00Z",
+      "ondrej-debian-bookworm": "2027-01-02T00:46:00Z",
+      "ondrej-debian-trixie": "2027-01-02T00:46:00Z"
     },
     "2025-12-18": {
-      "serverpilot-noble": "2026-12-25T19:54:00Z",
-      "serverpilot-jammy": "2026-12-25T19:54:00Z",
-      "ondrej-debian-bookworm": "2026-12-25T19:54:00Z",
-      "ondrej-debian-trixie": "2026-12-25T19:54:00Z"
+      "serverpilot-noble": "2027-01-02T00:46:00Z",
+      "serverpilot-jammy": "2027-01-02T00:46:00Z",
+      "ondrej-debian-bookworm": "2027-01-02T00:46:00Z",
+      "ondrej-debian-trixie": "2027-01-02T00:46:00Z"
     },
     "2026-09-24": {
       "serverpilot-noble": "2026-12-27T17:24:00Z",
